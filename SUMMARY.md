@@ -280,21 +280,14 @@
 
 ## UNNAMED
 
-* [Page 3](unnamed/page-3.md)
-* [Page 1](unnamed/page-1.md)
+* [Как запустить Unnamed](unnamed/kak-zapustit-unnamed.md)
 * [WARDOGS](unnamed/wardogs/README.md)
   * [Как запустить Unnamed](unnamed/wardogs/kak-zapustit-unnamed.md)
   * [Как запустить Unnamed Chams](unnamed/wardogs/kak-zapustit-unnamed-chams.md)
   * [Решение проблем запуска](unnamed/wardogs/reshenie-problem-zapuska.md)
-* [Apex Legends](unnamed/apex-legends/README.md)
-  * [Как запустить Unnamed: Internal](unnamed/apex-legends/kak-zapustit-unnamed-internal/README.md)
-    * [Решение проблем запуска](unnamed/apex-legends/kak-zapustit-unnamed-internal/reshenie-problem-zapuska.md)
 * [Delta Force](unnamed/delta-force/README.md)
   * [Как запустить Unnamed: Internal](unnamed/delta-force/kak-zapustit-unnamed-internal.md)
   * [Решение проблем запуска](unnamed/delta-force/reshenie-problem-zapuska.md)
-* [Fortnite](unnamed/fortnite/README.md)
-  * [Как запустить Unnamed: Internal](unnamed/fortnite/kak-zapustit-unnamed-internal/README.md)
-    * [Решение проблем запуска](unnamed/fortnite/kak-zapustit-unnamed-internal/reshenie-problem-zapuska.md)
 * [Списки функций](unnamed/spiski-funkcii/README.md)
   * [WARDOGS](unnamed/spiski-funkcii/wardogs/README.md)
     * [WARDOGS Chams](unnamed/spiski-funkcii/wardogs/wardogs-chams.md)
@@ -309,6 +302,7 @@
   * [Fortnite](unnamed/spiski-funkcii/fortnite/README.md)
     * [Unnamed Internal](unnamed/spiski-funkcii/fortnite/unnamed-internal.md)
     * [Unnamed External](unnamed/spiski-funkcii/fortnite/unnamed-external.md)
+* [Устранение неполадок](unnamed/ustranenie-nepoladok.md)
 
 ## Memez
 
