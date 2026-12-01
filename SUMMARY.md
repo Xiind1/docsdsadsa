@@ -281,13 +281,6 @@
 ## UNNAMED
 
 * [Как запустить Unnamed](unnamed/kak-zapustit-unnamed.md)
-* [WARDOGS](unnamed/wardogs/README.md)
-  * [Как запустить Unnamed](unnamed/wardogs/kak-zapustit-unnamed.md)
-  * [Как запустить Unnamed Chams](unnamed/wardogs/kak-zapustit-unnamed-chams.md)
-  * [Решение проблем запуска](unnamed/wardogs/reshenie-problem-zapuska.md)
-* [Delta Force](unnamed/delta-force/README.md)
-  * [Как запустить Unnamed: Internal](unnamed/delta-force/kak-zapustit-unnamed-internal.md)
-  * [Решение проблем запуска](unnamed/delta-force/reshenie-problem-zapuska.md)
 * [Списки функций](unnamed/spiski-funkcii/README.md)
   * [WARDOGS](unnamed/spiski-funkcii/wardogs/README.md)
     * [WARDOGS Chams](unnamed/spiski-funkcii/wardogs/wardogs-chams.md)
