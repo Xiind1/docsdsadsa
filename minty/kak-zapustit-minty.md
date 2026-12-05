@@ -15,7 +15,7 @@ icon: circle-chevron-right
 
 ***
 
-1. Скачайте лаунчер - [ссылка для загрузки](https://loader.kindawindy.today/download)
+1. Скачайте лаунчер - [ссылка для загрузки](https://loader.kindawindy.today/)
 2. Запустите лаунчер и выберите вашу игру
 
 {% hint style="info" %}

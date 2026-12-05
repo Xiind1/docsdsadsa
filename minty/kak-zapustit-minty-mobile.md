@@ -6,7 +6,7 @@ icon: circle-chevron-right
 
 ## Установка <a href="#ustanovka" id="ustanovka"></a>
 
-1. **Ссылка для загрузки:** [ссылка для загрузки](https://apk.kindawindy.today/download)
+1. **Ссылка для загрузки:** [ссылка для загрузки](https://loader.kindawindy.today/)
 
 {% hint style="info" %}
 Если браузер блокирует загрузку, разрешите её вручную. Обычно появляется кнопка **Download anyway**.
